@@ -7,7 +7,7 @@ Cinetsidi se trata de un programa de manejo de datos para las taquillas de un ci
 ### 1.Diagrama de flujo general
 En primer lugar se muestra el diagrama de flujo que representa el funcionamiento general del programa realizado.
 
-![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/_Diagrama%20de%20flujo.jpeg)
+![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/_Diagrama%20de%20flujo.png)
 
  A continuación se explica el codigo del programa asociado a cada opcion del menu, que se puede ver en el diagrama anterior.
 
@@ -22,8 +22,7 @@ A continuación, como es la primera vez que usas el programa, tendrás que relle
 
 Una vez ya hemos rellenado nuestros datos y los de las peliculas, el programa empieza en un menú, en el que se muestran 3 opciones:
       1.Comprar entradas.
-      2.Devolver entradas.
-      3.Cerrar el programa.
+      2.Cerrar el programa.
 
 ![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/menuinicio29.PNG)
 
@@ -49,16 +48,6 @@ Una vez terminada la compra, se genera un archivo "ticket". En él se muetra el 
 
 
 
-### Opción 2 (Devolver entradas):
-En caso de que un cliente solicite devolver entradas, el proceso será el mismo que el de compra. Habrá que elegir la pelicula, el numero de entradas a devolver y los asientos que estaban reservados. 
-
-A continuacion se enseña la pantalla una vez la pelicula y el número de entradas ha sido seleccionado.
-
-![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/devolucionasientos1.PNG)
-
-Seleccionamos los asientos reservados a devolver. Nos aparecen los asientos ya libres.
-
-![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/entradasdevueltasasientos.PNG)
 
 
 
