@@ -24,7 +24,7 @@ Una vez ya hemos rellenado nuestros datos y los de las peliculas, el programa em
       1.Comprar entradas.
       2.Cerrar el programa.
 
-![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/menuinicio29.PNG)
+![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/2opciones.PNG)
 
 ### Opción 1(Comprar entradas):
 Como taquillero, tendras que preguntar al cliente qué pelicula quiere ver,
