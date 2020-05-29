@@ -2,7 +2,7 @@
 
 ***
 
-Cinetsidi se trata de un programa de manejo de datos para las taquillas de un cine. El encargado podrá editar qué películas hay y en qué salas se proyectarán, junto con sus horarios; también se encargará de la venta de entradas 
+Cinetsidi se trata de un programa de manejo de datos para las taquillas de un cine. Está completamente enfocado para ayudar y facilitar el trabajo de un taquillero de un cine. TODOS los aspectos del código pueden ser editables desde los defines, desde el número de salas y películas hasta la contraseña o la dimensiones de cada sala.
 
 # Funcionamiento
 ### 1.Diagrama de flujo general
