@@ -1,4 +1,4 @@
-![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/logo.jpg?raw=true)
+![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/logo%20(1).jpg)
 
 ***
 
