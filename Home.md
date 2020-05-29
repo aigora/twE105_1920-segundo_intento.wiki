@@ -46,7 +46,7 @@ Una vez elegidos los asientos, el programa calcula el precio y pregunta si el cl
 
 Una vez terminada la compra, se almacena toda la información de compra así como precios y descuentos de cada consumidor en un fichero llamado "recibo". Del mismo modo, con la ayuda de una estructura que ha ido almacenando todos los datos introducidos, se crea un segundo fichero de nombre "entrada" en el que se imprime toda la información que el cliente necesita para disfrutar de la película como la sala y hora, el número de asientos así como la fila y columna de cada uno de ellos individualmente.
 
-Estos ficheros están hechos para que la información que se almacene ahí y una máquina rápidamente los imprima para que el taquillero pueda entregarselos al cliente. Los ficheros se limpian cada mañana automáticamente uando el trabajador compila el código.
+Estos ficheros están hechos para que la información que se almacene ahí y una máquina rápidamente los imprima para que el taquillero pueda entregarselos al cliente. Los ficheros se limpian cada mañana automáticamente cuando el trabajador compila el código.
 
 ![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/ticket.PNG)
 
