@@ -20,7 +20,7 @@ A continuación, como es la primera vez que usas el programa, tendrás que relle
 
 ![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/peliculasyhora29.PNG)
 
-Una vez ya hemos rellenado nuestros datos y los de las peliculas, el programa empieza en un menú, en el que se muestran 3 opciones:
+Una vez ya hemos rellenado nuestros datos y los de las peliculas, el programa empieza en un menú, en el que se muestran 2 opciones:
       1.Comprar entradas.
       2.Cerrar el programa.
 
