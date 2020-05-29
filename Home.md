@@ -2,7 +2,7 @@
 
 ***
 
-Cinetsidi se trata de un programa de manejo de datos para las taquillas de un cine. El encargado podrá editar qué películas hay y en qué salas se proyectarán, junto con sus horarios; también se encargará de la venta de entradas y sus posibles devoluciones.
+Cinetsidi se trata de un programa de manejo de datos para las taquillas de un cine. El encargado podrá editar qué películas hay y en qué salas se proyectarán, junto con sus horarios; también se encargará de la venta de entradas 
 # Funcionamiento
 ### 1.Diagrama de flujo general
 En primer lugar se muestra el diagrama de flujo que representa el funcionamiento general del programa realizado.
@@ -12,7 +12,7 @@ En primer lugar se muestra el diagrama de flujo que representa el funcionamiento
  A continuación se explica el codigo del programa asociado a cada opcion del menu, que se puede ver en el diagrama anterior.
 
 ### 2.Inicio de sesión
-El programa arranca pidiedote tu nombre de usuario y la contraseña.
+El programa arranca pidiendote tu nombre de usuario y la contraseña.
 
 ![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/iniciosesion29.PNG)
 
@@ -21,6 +21,7 @@ A continuación, como es la primera vez que usas el programa, tendrás que relle
 ![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/peliculasyhora29.PNG)
 
 Una vez ya hemos rellenado nuestros datos y los de las peliculas, el programa empieza en un menú, en el que se muestran 2 opciones:
+
       1.Comprar entradas.
       2.Cerrar el programa.
 
@@ -40,6 +41,7 @@ Por último los asientos.
 ![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/elecci%C3%B3nasientos.PNG)
 
 Una vez termiando el proceso de seleción de entradas, nos lleva al menú de pago, donde nos pregunta si se tiene algún tipo de descuento. 
+
 ![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/descuento29.PNG)
 
 Una vez terminada la compra, se genera un archivo "ticket". En él se muetra el número de entradas, el asiento y el precio total.
