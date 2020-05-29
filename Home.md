@@ -2,7 +2,8 @@
 
 ***
 
-Cinetsidi se trata de un programa de manejo de datos para las taquillas de un cine. El encargado podrá editar qué películas hay y en qué salas se proyectarán, junto con sus horarios; también se encargará de la venta de entradas y sus posibles devoluciones.
+Cinetsidi se trata de un programa de manejo de datos para las taquillas de un cine. El encargado podrá editar qué películas hay y en qué salas se proyectarán, junto con sus horarios; también se encargará de la venta de entradas 
+
 # Funcionamiento
 ### 1.Diagrama de flujo general
 En primer lugar se muestra el diagrama de flujo que representa el funcionamiento general del programa realizado.
@@ -24,7 +25,7 @@ Una vez finalizado este proceso, el programa comienza un bucle conocido como men
       1.Comprar entradas.
       2.Cerrar el programa.
 
-![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/menuinicio29.PNG)
+![](https://github.com/aigora/twE105_1920-segundo_intento/blob/master/fotoswiki/2opciones.PNG)
 
 ### Opción 1(Comprar entradas):
 Como taquillero, siguiendo las indicaciones del programa, tendrás que preguntar al cliente qué película quiere ver,
